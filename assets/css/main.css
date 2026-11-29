@@ -701,6 +701,19 @@ button:focus-visible, .dlbtnforwin:focus-visible, .dlbtnforand:focus-visible {
     transform: scale3D(1.03, 1.03, 1);
 }
 
+.footerMixLogo > img {
+	width: 50px !important;
+	height: 50px !important;
+	margin: 0 10px 0 0 !important;
+	transition: 0.2s;
+	border-radius: 20px;
+	border: 1px solid white;
+}
+
+.footerMixLogo:hover img {
+    transform: scale3D(1.03, 1.03, 1);
+}
+
 .footerlinks {
     display: inline;
     position: relative;
@@ -739,3 +752,10 @@ button:focus-visible, .dlbtnforwin:focus-visible, .dlbtnforand:focus-visible {
     position: relative;
     z-index: 1;
 }
+
+/* =========================================================
+                             MIX
+   ========================================================= */
+   .mixgrid > div {
+    min-height: 300px !important;
+   }
