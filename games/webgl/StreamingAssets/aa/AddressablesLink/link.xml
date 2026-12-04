@@ -1,0 +1,655 @@
+<linker>
+  <assembly fullname="Audio, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="ClubPenguin.Audio.AnimToFabricEvents" preserve="all" />
+    <type fullname="ClubPenguin.Audio.AudioEffects" preserve="all" />
+    <type fullname="ClubPenguin.Audio.ButtonToFabricEvents" preserve="all" />
+    <type fullname="ClubPenguin.Audio.AudioEffects/OnCollisionEntry" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="BlobShadows, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="ClubPenguin.BlobShadows.BlobShadowCaster" preserve="all" />
+  </assembly>
+  <assembly fullname="Breadcrumbs, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="ClubPenguin.Breadcrumbs.FeatureLabelBreadcrumb" preserve="all" />
+    <type fullname="ClubPenguin.Breadcrumbs.FeatureLabelBreadcrumbDefinition" preserve="all" />
+    <type fullname="ClubPenguin.Breadcrumbs.MultipleNotificationBreadcrumb" preserve="all" />
+    <type fullname="ClubPenguin.Breadcrumbs.NotificationBreadcrumb" preserve="all" />
+    <type fullname="ClubPenguin.Breadcrumbs.NotificationBreadcrumbResetter" preserve="all" />
+    <type fullname="ClubPenguin.Breadcrumbs.PersistentBreadcrumbTypeDefinition" preserve="all" />
+    <type fullname="ClubPenguin.Breadcrumbs.TutorialBreadcrumb" preserve="all" />
+    <type fullname="ClubPenguin.Breadcrumbs.StaticBreadcrumbDefinitionKey" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.Breadcrumbs.PersistentBreadcrumbTypeDefinitionKey" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Cinematography, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="ClubPenguin.Cinematography.CameraController" preserve="all" />
+    <type fullname="ClubPenguin.Cinematography.CameraControllerTransition" preserve="all" />
+    <type fullname="ClubPenguin.Cinematography.DialogFramer" preserve="all" />
+    <type fullname="ClubPenguin.Cinematography.ElasticGlancer" preserve="all" />
+    <type fullname="ClubPenguin.Cinematography.FixedOffsetFramer" preserve="all" />
+    <type fullname="ClubPenguin.Cinematography.FixedOffsetGoalPlanner" preserve="all" />
+    <type fullname="ClubPenguin.Cinematography.FixedPositionGoalPlanner" preserve="all" />
+    <type fullname="ClubPenguin.Cinematography.HeightOffsetGoalPlanner" preserve="all" />
+    <type fullname="ClubPenguin.Cinematography.HeightOffsetGoalPlannerSettingsComponent" preserve="all" />
+    <type fullname="ClubPenguin.Cinematography.LookAheadFramer" preserve="all" />
+    <type fullname="ClubPenguin.Cinematography.LookAheadFramerSettingsComponent" preserve="all" />
+    <type fullname="ClubPenguin.Cinematography.MinDistanceConstraint" preserve="all" />
+    <type fullname="ClubPenguin.Cinematography.PointOfInterest" preserve="all" />
+    <type fullname="ClubPenguin.Cinematography.PointOfInterestGlancer" preserve="all" />
+    <type fullname="ClubPenguin.Cinematography.RailConstraint" preserve="all" />
+    <type fullname="ClubPenguin.Cinematography.RailDolly" preserve="all" />
+    <type fullname="ClubPenguin.Cinematography.RailDollyFramer" preserve="all" />
+    <type fullname="ClubPenguin.Cinematography.RailDollyGoalPlanner" preserve="all" />
+    <type fullname="ClubPenguin.Cinematography.RailRotationConstraint" preserve="all" />
+    <type fullname="ClubPenguin.Cinematography.HeightOffsetGoalPlannerSettings" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.Cinematography.LookAheadFramerSettings" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="ClassicMiniGamesUtilities, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="ClubPenguin.Actions.LaunchClassicMiniGamesAction" preserve="all" />
+  </assembly>
+  <assembly fullname="Core, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="ClubPenguin.Core.GameObjectActiveSettingsComponent" preserve="all" />
+    <type fullname="ClubPenguin.Core.GroupDefinition" preserve="all" />
+    <type fullname="ClubPenguin.Core.Manifest" preserve="all" />
+    <type fullname="ClubPenguin.Core.SmoothBezierCurve" preserve="all" />
+    <type fullname="ClubPenguin.Core.SmoothBezierNode" preserve="all" />
+    <type fullname="ClubPenguin.Core.StateMachineLoaderSettingsComponent" preserve="all" />
+    <type fullname="ClubPenguin.Core.TagCategoryDefinition" preserve="all" />
+    <type fullname="ClubPenguin.Core.TagDefinition" preserve="all" />
+    <type fullname="ClubPenguin.Core.ScheduledEventDateDefinitionKey" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.Core.CollisionRuleSetDefinitionKey" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.Core.GameObjectActiveSettings" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.Core.GroupDefinitionKey" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.Core.StaticGameData.StaticGameDataDefinitionKey" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.Core.StateMachineLoaderSettings" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="DecorationInventory, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="ClubPenguin.DecorationInventory.DecorationDefinition" preserve="all" />
+    <type fullname="ClubPenguin.DecorationInventory.DecorationRenderData" preserve="all" />
+    <type fullname="ClubPenguin.DecorationInventory.StructureRenderData" preserve="all" />
+    <type fullname="ClubPenguin.DecorationInventory.DecorationCategoryDefinitionDefinitionKey" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.DecorationInventory.DecorationInstanceRewardDefinition" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.DecorationInventory.DecorationRenderDataContentKey" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Fabric.Core, Version=4.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Fabric.AudioComponent" preserve="all" />
+    <type fullname="Fabric.BlendComponent" preserve="all" />
+    <type fullname="Fabric.EventListComponent" preserve="all" />
+    <type fullname="Fabric.EventListener" preserve="all" />
+    <type fullname="Fabric.EventTrigger" preserve="all" />
+    <type fullname="Fabric.GroupComponent" preserve="all" />
+    <type fullname="Fabric.IntroLoopOutroComponent" preserve="all" />
+    <type fullname="Fabric.RandomAudioClipComponent" preserve="all" />
+    <type fullname="Fabric.RandomComponent" preserve="all" />
+    <type fullname="Fabric.SequenceComponent" preserve="all" />
+    <type fullname="Fabric.SwitchComponent" preserve="all" />
+    <type fullname="Fabric.AudioClipHandle" preserve="nothing" serialized="true" />
+    <type fullname="Fabric.Component/MIDIProperties" preserve="nothing" serialized="true" />
+    <type fullname="Fabric.DSPParameterData" preserve="nothing" serialized="true" />
+    <type fullname="Fabric.EventEditor" preserve="nothing" serialized="true" />
+    <type fullname="Fabric.GlobalParameterData" preserve="nothing" serialized="true" />
+    <type fullname="Fabric.GlobalSwitchParameterData" preserve="nothing" serialized="true" />
+    <type fullname="Fabric.OverrideParameters" preserve="nothing" serialized="true" />
+    <type fullname="Fabric.RTPManager" preserve="nothing" serialized="true" />
+    <type fullname="Fabric.SwitchPresetData" preserve="nothing" serialized="true" />
+    <type fullname="Fabric.TransitionToSnapshotData" preserve="nothing" serialized="true" />
+    <type fullname="Fabric.Marker" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Igloo, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="ClubPenguin.Igloo.DecorationScaleAndRotateMediator" preserve="all" />
+    <type fullname="ClubPenguin.Igloo.IglooRemoveDecorationUIController" preserve="all" />
+    <type fullname="ClubPenguin.Igloo.SceneStateToggler" preserve="all" />
+  </assembly>
+  <assembly fullname="Input, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="ClubPenguin.Input.ButtonClickListener" preserve="all" />
+    <type fullname="ClubPenguin.Input.InputMappedButton" preserve="all" />
+    <type fullname="ClubPenguin.Input.ButtonClickListener/ButtonClickListenerEvent" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="ObjectManipulation, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="ClubPenguin.ObjectManipulation.CollidableObject" preserve="all" />
+    <type fullname="ClubPenguin.ObjectManipulation.CollidableObjectCollisionOverrides" preserve="all" />
+    <type fullname="ClubPenguin.ObjectManipulation.CollidableObjectReloadColliders" preserve="all" />
+    <type fullname="ClubPenguin.ObjectManipulation.MultiPointLineAttractor" preserve="all" />
+    <type fullname="ClubPenguin.ObjectManipulation.PartneredObject" preserve="all" />
+    <type fullname="ClubPenguin.ObjectManipulation.PerserveLocalNonZeroRotation" preserve="all" />
+    <type fullname="ClubPenguin.ObjectManipulation.SplittableObject" preserve="all" />
+  </assembly>
+  <assembly fullname="PartyGame, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="ClubPenguin.PartyGames.PartyGameBehaviourTag" preserve="all" />
+  </assembly>
+  <assembly fullname="PlayMaker, Version=1.6.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="FsmTemplate" preserve="all" />
+    <type fullname="PlayMakerFSM" preserve="all" />
+    <type fullname="HutongGames.PlayMaker.ActionData" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.Fsm" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.Fsm/EditorFlags" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.FsmAnimationCurve" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.FsmBool" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.FsmEvent" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.FsmFloat" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.FsmGameObject" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.FsmInt" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.FsmObject" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.FsmOwnerDefault" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.FsmQuaternion" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.FsmState" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.FsmString" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.FsmTemplateControl" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.FsmTransition" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.FsmVariables" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.FsmVector3" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.UiEvents" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.FsmArray" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.FsmVar" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.FsmVarOverride" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.NamedVariable" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.FsmColor" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.FsmEnum" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.FsmMaterial" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.FsmProperty" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.FsmRect" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.FsmTexture" preserve="nothing" serialized="true" />
+    <type fullname="HutongGames.PlayMaker.FsmVector2" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="ReMix-Game, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="BeachBall" preserve="all" />
+    <type fullname="ButtonDisablerOverride" preserve="all" />
+    <type fullname="ClubPenguin.Actions.AbortOnSpecifiedTargetAction" preserve="all" />
+    <type fullname="ClubPenguin.Actions.BroadcastMessageAction" preserve="all" />
+    <type fullname="ClubPenguin.Actions.DestroyObjectAction" preserve="all" />
+    <type fullname="ClubPenguin.Actions.EquipPropItemAction" preserve="all" />
+    <type fullname="ClubPenguin.Actions.FabricSetSwitchAction" preserve="all" />
+    <type fullname="ClubPenguin.Actions.FilterTriggerAction" preserve="all" />
+    <type fullname="ClubPenguin.Actions.ForceInteractionAction" preserve="all" />
+    <type fullname="ClubPenguin.Actions.GetDirectionAction" preserve="all" />
+    <type fullname="ClubPenguin.Actions.GetPointToTargetAction" preserve="all" />
+    <type fullname="ClubPenguin.Actions.HapticFeedbackAction" preserve="all" />
+    <type fullname="ClubPenguin.Actions.IfLocomotionAction" preserve="all" />
+    <type fullname="ClubPenguin.Actions.ImpulseAction" preserve="all" />
+    <type fullname="ClubPenguin.Actions.LocomoteToAction" preserve="all" />
+    <type fullname="ClubPenguin.Actions.PlayAnimAction" preserve="all" />
+    <type fullname="ClubPenguin.Actions.SendFabricEventAction" preserve="all" />
+    <type fullname="ClubPenguin.Actions.SendMessageAction" preserve="all" />
+    <type fullname="ClubPenguin.Actions.SetPlayerParticipationStateAction" preserve="all" />
+    <type fullname="ClubPenguin.Actions.SetRotationAction" preserve="all" />
+    <type fullname="ClubPenguin.Actions.SetSitLocomotionAction" preserve="all" />
+    <type fullname="ClubPenguin.Actions.SpawnObjectAction" preserve="all" />
+    <type fullname="ClubPenguin.Actions.ToggleAnimParamAction" preserve="all" />
+    <type fullname="ClubPenguin.Actions.ToggleCoreGameplayAction" preserve="all" />
+    <type fullname="ClubPenguin.Actions.ToggleVisibilityAction" preserve="all" />
+    <type fullname="ClubPenguin.Actions.WaitAction" preserve="all" />
+    <type fullname="ClubPenguin.Actions.WaitForVelocityAction" preserve="all" />
+    <type fullname="ClubPenguin.Actions.WarpToTransformAction" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.ActionEventWatcher" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.ConsumablePurchaseWatcher" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.ConsumableWatcher" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.CreateCustomEquippedWatcher" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.DanceBattleQuestGameController" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.DialogList" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.DoMascotInteractionAction" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.EmoteTextAndExpressionWatcher" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.EndMascotInteractionAction" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.FishingSuccessWatcher" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.InteractionWatcher" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.MascotController" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.MascotDefinition" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.QuestDefinition" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.QuestFireworkCannon" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.QuestFireworkCannonsController" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.QuestJumpTrigger" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.QuestPath" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.QuestPathNode" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.QuestTrigger" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.SendFSMEvent" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.SendQuestEvent" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.StartMascotInteractionAction" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.SubmitCatalogItemWatcher" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.SwitchWatcher" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.TargetHitWatcher" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.TaskCompletionWatcher" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.ToggleAnimationsOnTrigger" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.UserGroupWatcher" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.ZonedTaskDefinition" preserve="all" />
+    <type fullname="ClubPenguin.Analytics.LogAnalyticsGameActionAction" preserve="all" />
+    <type fullname="ClubPenguin.Analytics.LogGameActionOnClick" preserve="all" />
+    <type fullname="ClubPenguin.AvatarColorDefinition" preserve="all" />
+    <type fullname="ClubPenguin.BoxImpulse" preserve="all" />
+    <type fullname="ClubPenguin.CellPhone.CellPhoneHomeButton" preserve="all" />
+    <type fullname="ClubPenguin.CellPhone.CellPhoneReceptionBars" preserve="all" />
+    <type fullname="ClubPenguin.ChairProperties" preserve="all" />
+    <type fullname="ClubPenguin.Chat.EmoteDefinition" preserve="all" />
+    <type fullname="ClubPenguin.ChildOfMask" preserve="all" />
+    <type fullname="ClubPenguin.ClothingDesigner.DragContainer" preserve="all" />
+    <type fullname="ClubPenguin.CoinsForChangeStation" preserve="all" />
+    <type fullname="ClubPenguin.Collectibles.CollectibleDefinition" preserve="all" />
+    <type fullname="ClubPenguin.Collectibles.CollectibleOptimizer" preserve="all" />
+    <type fullname="ClubPenguin.Collectibles.SceneryCollectible" preserve="all" />
+    <type fullname="ClubPenguin.Collectibles.SceneryCollectibleTrigger" preserve="all" />
+    <type fullname="ClubPenguin.Configuration.ConditionalDefinition_FloatArray" preserve="all" />
+    <type fullname="ClubPenguin.Configuration.ConditionalDefinition_Int" preserve="all" />
+    <type fullname="ClubPenguin.Configuration.ConditionalDefinition_IntArray" preserve="all" />
+    <type fullname="ClubPenguin.Configuration.ConditionalTier_FloatArray" preserve="all" />
+    <type fullname="ClubPenguin.Configuration.ConditionalTier_Int" preserve="all" />
+    <type fullname="ClubPenguin.Configuration.ConditionalTier_IntArray" preserve="all" />
+    <type fullname="ClubPenguin.Configuration.ConditionDefinition_Memory" preserve="all" />
+    <type fullname="ClubPenguin.Configuration.ConditionDefinition_Platform" preserve="all" />
+    <type fullname="ClubPenguin.Configuration.DynamicTiers.LODPenguinQualityIndexDynamicTier" preserve="all" />
+    <type fullname="ClubPenguin.Configuration.NestedConditionDefinition" preserve="all" />
+    <type fullname="ClubPenguin.CPRewardDefinition" preserve="all" />
+    <type fullname="ClubPenguin.CustomZonePathingTarget" preserve="all" />
+    <type fullname="ClubPenguin.DecalDefinition" preserve="all" />
+    <type fullname="ClubPenguin.DestroyOnParticleSystem" preserve="all" />
+    <type fullname="ClubPenguin.DestructableItem" preserve="all" />
+    <type fullname="ClubPenguin.DisneyStore.DisneyStoreDefinition" preserve="all" />
+    <type fullname="ClubPenguin.DisneyStore.DisneyStoreFranchiseDefinition" preserve="all" />
+    <type fullname="ClubPenguin.DisneyStore.DisneyStoreItemDefinition" preserve="all" />
+    <type fullname="ClubPenguin.EnableColliderOnGameObjectEnable" preserve="all" />
+    <type fullname="ClubPenguin.FabricDefinition" preserve="all" />
+    <type fullname="ClubPenguin.Game.Animation.PenguinSnowballIdleAnimationStateHandler" preserve="all" />
+    <type fullname="ClubPenguin.Game.Animation.PenguinTorsoIdleAnimationStateHandler" preserve="all" />
+    <type fullname="ClubPenguin.Game.PartyGames.DanceBattleAnimationEventHandler" preserve="all" />
+    <type fullname="ClubPenguin.GameObjectSelector" preserve="all" />
+    <type fullname="ClubPenguin.Gui.TintToggleGroupButton" preserve="all" />
+    <type fullname="ClubPenguin.Gui.TintToggleGroupButton_Text_TMP" preserve="all" />
+    <type fullname="ClubPenguin.Gui.TintToggleGroupButton_TMP" preserve="all" />
+    <type fullname="ClubPenguin.Igloo.Catalog.IglooCatalogController" preserve="all" />
+    <type fullname="ClubPenguin.Igloo.Catalog.IglooCatalogItem" preserve="all" />
+    <type fullname="ClubPenguin.Igloo.Catalog.IglooCatalogPurchaseConfirmation" preserve="all" />
+    <type fullname="ClubPenguin.Igloo.UI.AudioScreenButton" preserve="all" />
+    <type fullname="ClubPenguin.Igloo.UI.DecorationCategoryButton" preserve="all" />
+    <type fullname="ClubPenguin.Igloo.UI.IglooCustomizationButton" preserve="all" />
+    <type fullname="ClubPenguin.Igloo.UI.IglooListItem" preserve="all" />
+    <type fullname="ClubPenguin.Igloo.UI.IglooListScreenController" preserve="all" />
+    <type fullname="ClubPenguin.Igloo.UI.ManageIglooPopupButton" preserve="all" />
+    <type fullname="ClubPenguin.IglooCreateButton" preserve="all" />
+    <type fullname="ClubPenguin.IglooPropertiesCard" preserve="all" />
+    <type fullname="ClubPenguin.IglooPropertiesCardAnimator" preserve="all" />
+    <type fullname="ClubPenguin.ImageBuilderCameraData" preserve="all" />
+    <type fullname="ClubPenguin.Input.NavBarTitleInputMap" preserve="all" />
+    <type fullname="ClubPenguin.Input.PromptControllerInputHandler" preserve="all" />
+    <type fullname="ClubPenguin.Input.PromptControllerInputMap" preserve="all" />
+    <type fullname="ClubPenguin.Interactables.InvitationalItemExperience" preserve="all" />
+    <type fullname="ClubPenguin.Locomotion.InteractionIdentifier" preserve="all" />
+    <type fullname="ClubPenguin.Locomotion.MotionTracker" preserve="all" />
+    <type fullname="ClubPenguin.Locomotion.SurfaceSwimProperties" preserve="all" />
+    <type fullname="ClubPenguin.LOD.LODSystemData" preserve="all" />
+    <type fullname="ClubPenguin.LOD.LODWeightingAFKData" preserve="all" />
+    <type fullname="ClubPenguin.LOD.LODWeightingDistanceRangeData" preserve="all" />
+    <type fullname="ClubPenguin.LOD.LODWeightingFriendsData" preserve="all" />
+    <type fullname="ClubPenguin.LOD.LODWeightingGeneratedCurveData" preserve="all" />
+    <type fullname="ClubPenguin.LOD.LODWeightingInteractionData" preserve="all" />
+    <type fullname="ClubPenguin.LOD.LODWeightingZoneAOIData" preserve="all" />
+    <type fullname="ClubPenguin.LookAtLocalPlayerObserver" preserve="all" />
+    <type fullname="ClubPenguin.ManageIglooPopupController" preserve="all" />
+    <type fullname="ClubPenguin.Marketplace.Marketplace" preserve="all" />
+    <type fullname="ClubPenguin.Marketplace.MarketplaceDefinition" preserve="all" />
+    <type fullname="ClubPenguin.MemberAccess" preserve="all" />
+    <type fullname="ClubPenguin.MiniGames.Fishing.LootTableBucketDefinition" preserve="all" />
+    <type fullname="ClubPenguin.MiniGames.Fishing.LootTableRewardDefinition" preserve="all" />
+    <type fullname="ClubPenguin.MovementAnimationCurve" preserve="all" />
+    <type fullname="ClubPenguin.Net.NetworkAnimationSyncController" preserve="all" />
+    <type fullname="ClubPenguin.OutfitCustomizerTransitionButton" preserve="all" />
+    <type fullname="ClubPenguin.Participation.ParticipationObserver" preserve="all" />
+    <type fullname="ClubPenguin.ParticleEffectMaxParticlesLODLimiter" preserve="all" />
+    <type fullname="ClubPenguin.PlayerCounterObserver" preserve="all" />
+    <type fullname="ClubPenguin.PrefabLoader" preserve="all" />
+    <type fullname="ClubPenguin.PrivacyButtonController" preserve="all" />
+    <type fullname="ClubPenguin.PrivacySelectorController" preserve="all" />
+    <type fullname="ClubPenguin.Props.Prop" preserve="all" />
+    <type fullname="ClubPenguin.Props.PropCancel" preserve="all" />
+    <type fullname="ClubPenguin.Props.PropControlsOverride" preserve="all" />
+    <type fullname="ClubPenguin.Props.PropDeactivateOnRelease" preserve="all" />
+    <type fullname="ClubPenguin.Props.PropDefinition" preserve="all" />
+    <type fullname="ClubPenguin.Props.PropExperience" preserve="all" />
+    <type fullname="ClubPenguin.Props.PropIK" preserve="all" />
+    <type fullname="ClubPenguin.Props.PropRevealSpawnedOnRelease" preserve="all" />
+    <type fullname="ClubPenguin.Props.PropSpawnGameObjectOnRelease" preserve="all" />
+    <type fullname="ClubPenguin.Props.PropSpawnOnUse" preserve="all" />
+    <type fullname="ClubPenguin.Repulse" preserve="all" />
+    <type fullname="ClubPenguin.Rewards.RewardThemeDefinition" preserve="all" />
+    <type fullname="ClubPenguin.RotateTransform" preserve="all" />
+    <type fullname="ClubPenguin.SetSceneStateButton" preserve="all" />
+    <type fullname="ClubPenguin.ShakeCollectible" preserve="all" />
+    <type fullname="ClubPenguin.SharedActionGraphState" preserve="all" />
+    <type fullname="ClubPenguin.SpecialEvents.ScheduledCostume" preserve="all" />
+    <type fullname="ClubPenguin.SpriteSelector" preserve="all" />
+    <type fullname="ClubPenguin.Switches.CompoundSwitch" preserve="all" />
+    <type fullname="ClubPenguin.Switches.SwitchVolume" preserve="all" />
+    <type fullname="ClubPenguin.SwordTrigger" preserve="all" />
+    <type fullname="ClubPenguin.TemplateDefinition" preserve="all" />
+    <type fullname="ClubPenguin.TintSelector" preserve="all" />
+    <type fullname="ClubPenguin.Tubes.TubeDefinition" preserve="all" />
+    <type fullname="ClubPenguin.Tubes.TubeInventoryButton" preserve="all" />
+    <type fullname="ClubPenguin.Tubes.TubeInventoryScreenController" preserve="all" />
+    <type fullname="ClubPenguin.TutorialBreadcrumbVisibilityController" preserve="all" />
+    <type fullname="ClubPenguin.UI.AccessibilityLargeScaleModifer" preserve="all" />
+    <type fullname="ClubPenguin.UI.AndroidNavigationBarController" preserve="all" />
+    <type fullname="ClubPenguin.UI.AnimationToggleGroupButton" preserve="all" />
+    <type fullname="ClubPenguin.UI.AvatarImageComponent" preserve="all" />
+    <type fullname="ClubPenguin.UI.ButtonController" preserve="all" />
+    <type fullname="ClubPenguin.UI.ButtonEventSource" preserve="all" />
+    <type fullname="ClubPenguin.UI.ChatPhraseDefinition" preserve="all" />
+    <type fullname="ClubPenguin.UI.ChatPhraseDefinitionList" preserve="all" />
+    <type fullname="ClubPenguin.UI.CoinsDisplayTMP" preserve="all" />
+    <type fullname="ClubPenguin.UI.CoinsForChangeCounter" preserve="all" />
+    <type fullname="ClubPenguin.UI.CoinsForChangePopupController" preserve="all" />
+    <type fullname="ClubPenguin.UI.CoinsForChangeTracker" preserve="all" />
+    <type fullname="ClubPenguin.UI.ConsumablesInventoryScreenController" preserve="all" />
+    <type fullname="ClubPenguin.UI.DiscountableItemPriceTag" preserve="all" />
+    <type fullname="ClubPenguin.UI.DisneyStoreController" preserve="all" />
+    <type fullname="ClubPenguin.UI.DisneyStoreFranchise" preserve="all" />
+    <type fullname="ClubPenguin.UI.DisneyStoreFranchiseItem" preserve="all" />
+    <type fullname="ClubPenguin.UI.DisneyStoreHome" preserve="all" />
+    <type fullname="ClubPenguin.UI.DisneyStoreHomeFranchiseItem" preserve="all" />
+    <type fullname="ClubPenguin.UI.DisneyStoreHomeSlider" preserve="all" />
+    <type fullname="ClubPenguin.UI.DisneyStoreHomeSliderItem" preserve="all" />
+    <type fullname="ClubPenguin.UI.DisneyStoreOwnedConfirmation" preserve="all" />
+    <type fullname="ClubPenguin.UI.DisneyStorePurchaseConfirmation" preserve="all" />
+    <type fullname="ClubPenguin.UI.DisneyStoreTrayAnimator" preserve="all" />
+    <type fullname="ClubPenguin.UI.DisplayNameTextComponentTMP" preserve="all" />
+    <type fullname="ClubPenguin.UI.EmptyGraphic" preserve="all" />
+    <type fullname="ClubPenguin.UI.ExchangeScreenControllerV2" preserve="all" />
+    <type fullname="ClubPenguin.UI.ExchangeScreenInventory" preserve="all" />
+    <type fullname="ClubPenguin.UI.ExchangeScreenInventoryItem" preserve="all" />
+    <type fullname="ClubPenguin.UI.FriendRequestsSubsetController" preserve="all" />
+    <type fullname="ClubPenguin.UI.FriendsGridController" preserve="all" />
+    <type fullname="ClubPenguin.UI.FriendsScreenSearchController" preserve="all" />
+    <type fullname="ClubPenguin.UI.FriendsScreenStateHandler" preserve="all" />
+    <type fullname="ClubPenguin.UI.FriendsSearchBarController" preserve="all" />
+    <type fullname="ClubPenguin.UI.GearInventoryButton" preserve="all" />
+    <type fullname="ClubPenguin.UI.GearInventoryScreenController" preserve="all" />
+    <type fullname="ClubPenguin.UI.IglooPromptController" preserve="all" />
+    <type fullname="ClubPenguin.UI.InputBarFieldLoader" preserve="all" />
+    <type fullname="ClubPenguin.UI.InteractIndicatorOffset" preserve="all" />
+    <type fullname="ClubPenguin.UI.InvitationIndicatorController" preserve="all" />
+    <type fullname="ClubPenguin.UI.KeyboardEventSource" preserve="all" />
+    <type fullname="ClubPenguin.UI.LayoutElementHeightTweener" preserve="all" />
+    <type fullname="ClubPenguin.UI.LayoutElementPreferrredHeightToKeyboardHeight" preserve="all" />
+    <type fullname="ClubPenguin.UI.LevelProgressDisplay" preserve="all" />
+    <type fullname="ClubPenguin.UI.LevelTooltipButton" preserve="all" />
+    <type fullname="ClubPenguin.UI.LockedItemGroup" preserve="all" />
+    <type fullname="ClubPenguin.UI.LockedItemTag" preserve="all" />
+    <type fullname="ClubPenguin.UI.MainNavBarBackButtonEventToFSMEvent" preserve="all" />
+    <type fullname="ClubPenguin.UI.MascotLevelDisplay" preserve="all" />
+    <type fullname="ClubPenguin.UI.MaterialSelector" preserve="all" />
+    <type fullname="ClubPenguin.UI.MembershipFlowButtonDisabler" preserve="all" />
+    <type fullname="ClubPenguin.UI.MulticoloredList" preserve="all" />
+    <type fullname="ClubPenguin.UI.MyIglooTransitionButton" preserve="all" />
+    <type fullname="ClubPenguin.UI.OnOffGameObjectSelector" preserve="all" />
+    <type fullname="ClubPenguin.UI.OnOffGameObjectSettingsComponent" preserve="all" />
+    <type fullname="ClubPenguin.UI.PartyGameInventoryScreenController" preserve="all" />
+    <type fullname="ClubPenguin.UI.PenguinProfileColor" preserve="all" />
+    <type fullname="ClubPenguin.UI.PenguinProfileInfo" preserve="all" />
+    <type fullname="ClubPenguin.UI.PenguinProfileStateHandler" preserve="all" />
+    <type fullname="ClubPenguin.UI.QuestAdventuresLog" preserve="all" />
+    <type fullname="ClubPenguin.UI.QuestAdventuresLogQuests" preserve="all" />
+    <type fullname="ClubPenguin.UI.QuestInventoryScreen" preserve="all" />
+    <type fullname="ClubPenguin.UI.QuestLogMascotItem" preserve="all" />
+    <type fullname="ClubPenguin.UI.QuestsAdventuresStateHandler" preserve="all" />
+    <type fullname="ClubPenguin.UI.QuestsDetailsInventory" preserve="all" />
+    <type fullname="ClubPenguin.UI.QuestsHomeController" preserve="all" />
+    <type fullname="ClubPenguin.UI.QuestsScreenController" preserve="all" />
+    <type fullname="ClubPenguin.UI.RadialProgressBar" preserve="all" />
+    <type fullname="ClubPenguin.UI.ResponsiveGridCentering" preserve="all" />
+    <type fullname="ClubPenguin.UI.ScreenContainerBGToggler" preserve="all" />
+    <type fullname="ClubPenguin.UI.ScreenPenguinCamera" preserve="all" />
+    <type fullname="ClubPenguin.UI.ScreenPenguinCameraSettingsComponent" preserve="all" />
+    <type fullname="ClubPenguin.UI.ScreenPenguinRotation" preserve="all" />
+    <type fullname="ClubPenguin.UI.SetMainNavTitleTextOnStart" preserve="all" />
+    <type fullname="ClubPenguin.UI.ShowMembershipFlowButton" preserve="all" />
+    <type fullname="ClubPenguin.UI.ShowPromptComponent" preserve="all" />
+    <type fullname="ClubPenguin.UI.SizzleClipDefinition" preserve="all" />
+    <type fullname="ClubPenguin.UI.SortingOrderOverride" preserve="all" />
+    <type fullname="ClubPenguin.UI.StartEventSource" preserve="all" />
+    <type fullname="ClubPenguin.UI.StoreItemConfirmationPlacement" preserve="all" />
+    <type fullname="ClubPenguin.UI.UIDisabler" preserve="all" />
+    <type fullname="ClubPenguin.UI.UITimer" preserve="all" />
+    <type fullname="ClubPenguin.WaterProperties" preserve="all" />
+    <type fullname="ClubPenguin.World.ExactSpawnPointSelector" preserve="all" />
+    <type fullname="ClubPenguin.WorldEditor.ColliderGizmoView" preserve="all" />
+    <type fullname="ClubPenguin.WorldEditor.DestroyRendererAndFilterOnAwake" preserve="all" />
+    <type fullname="ClubPenguin.WorldEditor.Optimization.GameObjectData" preserve="all" />
+    <type fullname="ClubPenguin.WorldEditor.TriggerEditorView" preserve="all" />
+    <type fullname="ClubPenguin.WorldEditor.WallColliderEditorView" preserve="all" />
+    <type fullname="ClubPenguin.ZoneDefinition" preserve="all" />
+    <type fullname="ClubPenguin.ZoneTransition" preserve="all" />
+    <type fullname="DailyChallengesListItem" preserve="all" />
+    <type fullname="DestroySelfOnAnimationEvent" preserve="all" />
+    <type fullname="ExchangeScreenNumberRoll" preserve="all" />
+    <type fullname="ExchangeScreenReel" preserve="all" />
+    <type fullname="FXAlwaysFaceCamera" preserve="all" />
+    <type fullname="FXAutoDestruct" preserve="all" />
+    <type fullname="MainNavButtonSelector" preserve="all" />
+    <type fullname="MeshFXAnimator" preserve="all" />
+    <type fullname="ParticlePath" preserve="all" />
+    <type fullname="ParticlePathNode" preserve="all" />
+    <type fullname="RandomAnimChooser" preserve="all" />
+    <type fullname="ReMixGame.RunTimeWarpToActionModifier" preserve="all" />
+    <type fullname="ResetAnimController" preserve="all" />
+    <type fullname="SetLayerWeightAnimatorStateBehavior" preserve="all" />
+    <type fullname="SetTriggerInChild" preserve="all" />
+    <type fullname="UVRandomTileOffsetter" preserve="all" />
+    <type fullname="ClubPenguin.Adventure.DanceBattleQuestGameController/RoundMoveList" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.Adventure.DialogList/Entry" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.SpecialEvents.ScheduledSpawnData" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.SpecialEvents.ScheduledSwapMaterialData" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.Adventure.MascotDefinitionKey" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.ChairProperties/Properties" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.Props.PropIK/IKModifier" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.UI.InputButtonGroupContentKey" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.UI.PromptController/ButtonDefinition" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.UI.PromptController/ImageDefinition" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.UI.PromptController/TextDefinition" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.UI.SizzleClipDefinitionKey" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.WaterProperties/Properties" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.Adventure.MascotDefinition/QuestChapterData" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.LOD.LODSystemDataReference" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.LOD.LODWeightingDistanceRangeData/Range" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.LOD.WeightingCurveData" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.MapLimits" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.ZoneDefinitionKey" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.CoinRewardableDefinition" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.Collectibles.CollectibleRewardDefinition" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.Rewards.IglooSlotsRewardDefinition" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.Adventure.QuestDefinition/DQuestItem" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.Chat.EmoteRewardDefinition" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.ClothingDesigner.DecalRewardDefinition" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.ClothingDesigner.EquipmentInstanceRewardDefinition" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.ClothingDesigner.EquipmentTemplateRewardDefinition" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.ClothingDesigner.FabricRewardDefinition" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.Durable.DurableRewardDefinition" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.EquipmentCategoryDefinitionContentKey" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.NPC.MascotXPRewardDefinition" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.TemplateRenderDataContentKey" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.Tubes.TubeRewardDefinition" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.UI.DButton" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.Adventure.UserGroupWatcher/MultiUserSwitch" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.Tags.OutfitTagMatcher" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.Tags.TagMatcher" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.Tags.TagMatcher2" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.CellPhone.CellPhoneReceptionBarZoneInfo" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.UI.PromptDefinitionKey" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.CountChangeSettings" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.DestructableData" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.Consumable.ConsumableInstanceRewardDefinition" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.UI.OnOffGameObjectSettings" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.UI.ScreenPenguinCameraSettings" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="TutorialUI, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="ClubPenguin.TutorialUI.TutorialTooltipButton" preserve="all" />
+    <type fullname="ClubPenguin.TutorialUI.TutorialTooltipTMP" preserve="all" />
+  </assembly>
+  <assembly fullname="UI, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="ClubPenguin.StateMachineLoaderSettingsComponent" preserve="all" />
+    <type fullname="ClubPenguin.UI.BackButton" preserve="all" />
+    <type fullname="ClubPenguin.UI.CanvasScalerExt" preserve="all" />
+    <type fullname="ClubPenguin.UI.CanvasScalerExtMatchOverride" preserve="all" />
+    <type fullname="ClubPenguin.UI.CanvasScalerExtSettingsComponent" preserve="all" />
+    <type fullname="ClubPenguin.UI.FlowGridLayoutGroup" preserve="all" />
+    <type fullname="ClubPenguin.UI.GridPooledLayoutElement" preserve="all" />
+    <type fullname="ClubPenguin.UI.HorizontalScrollingLayoutElementPool" preserve="all" />
+    <type fullname="ClubPenguin.UI.ImageSettingsComponent" preserve="all" />
+    <type fullname="ClubPenguin.UI.InWorldText" preserve="all" />
+    <type fullname="ClubPenguin.UI.ModalBackground" preserve="all" />
+    <type fullname="ClubPenguin.UI.RectTransformSettingsComponent" preserve="all" />
+    <type fullname="ClubPenguin.UI.RotationWheel" preserve="all" />
+    <type fullname="ClubPenguin.UI.ScrollRectScrollWheelElasticity" preserve="all" />
+    <type fullname="ClubPenguin.UI.UIElementDisabler" preserve="all" />
+    <type fullname="ClubPenguin.UI.UIElementDisablerGroup" preserve="all" />
+    <type fullname="ClubPenguin.UI.VerticalGridPooledScrollRect" preserve="all" />
+    <type fullname="ClubPenguin.UI.ViewportOrContentSizeFitter" preserve="all" />
+    <type fullname="ClubPenguin.UI.CanvasScalerExtSettings" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.UI.RectTransformSettings" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.StateMachineLoaderSettings" preserve="nothing" serialized="true" />
+    <type fullname="ClubPenguin.UI.ImageSettings" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UiExtensions, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.UI.Extensions.NicerOutline" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.Addressables, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.AddressableAssets.Addressables" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.IAssetBundleResource" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.SceneProvider" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.TextMeshPro, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="TMPro.TextMeshProUGUI" preserve="all" />
+    <type fullname="TMPro.TMP_FontAsset" preserve="all" />
+    <type fullname="TMPro.FaceInfo_Legacy" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.FontAssetCreationSettings" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.KerningTable" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_Character" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_FontFeatureTable" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_FontWeightPair" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.VertexGradient" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEditor.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEditor.Audio.AudioMixerSnapshotController" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.AnimationClip" preserve="all" />
+    <type fullname="UnityEngine.Animator" preserve="all" />
+    <type fullname="UnityEngine.AnimatorOverrideController" preserve="all" />
+    <type fullname="UnityEngine.Avatar" preserve="all" />
+    <type fullname="UnityEngine.RuntimeAnimatorController" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.AudioModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Audio.AudioMixer" preserve="all" />
+    <type fullname="UnityEngine.Audio.AudioMixerGroup" preserve="all" />
+    <type fullname="UnityEngine.AudioClip" preserve="all" />
+    <type fullname="UnityEngine.AudioListener" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Camera" preserve="all" />
+    <type fullname="UnityEngine.Cubemap" preserve="all" />
+    <type fullname="UnityEngine.FlareLayer" preserve="all" />
+    <type fullname="UnityEngine.GameObject" preserve="all" />
+    <type fullname="UnityEngine.Material" preserve="all" />
+    <type fullname="UnityEngine.Mesh" preserve="all" />
+    <type fullname="UnityEngine.MeshFilter" preserve="all" />
+    <type fullname="UnityEngine.MeshRenderer" preserve="all" />
+    <type fullname="UnityEngine.Object" preserve="all" />
+    <type fullname="UnityEngine.RectTransform" preserve="all" />
+    <type fullname="UnityEngine.Shader" preserve="all" />
+    <type fullname="UnityEngine.SkinnedMeshRenderer" preserve="all" />
+    <type fullname="UnityEngine.Sprite" preserve="all" />
+    <type fullname="UnityEngine.Texture2D" preserve="all" />
+    <type fullname="UnityEngine.TrailRenderer" preserve="all" />
+    <type fullname="UnityEngine.Transform" preserve="all" />
+    <type fullname="UnityEngine.Events.PersistentCallGroup" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.RectOffset" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.ArgumentCache" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.PersistentListenerMode" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.UnityEvent" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.ParticleSystemModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.ParticleSystem" preserve="all" />
+    <type fullname="UnityEngine.ParticleSystemRenderer" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.PhysicsModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.BoxCollider" preserve="all" />
+    <type fullname="UnityEngine.CapsuleCollider" preserve="all" />
+    <type fullname="UnityEngine.MeshCollider" preserve="all" />
+    <type fullname="UnityEngine.PhysicsMaterial" preserve="all" />
+    <type fullname="UnityEngine.Rigidbody" preserve="all" />
+    <type fullname="UnityEngine.SphereCollider" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.TextRenderingModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Font" preserve="all" />
+    <type fullname="UnityEngine.TextMesh" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.UI.AspectRatioFitter" preserve="all" />
+    <type fullname="UnityEngine.UI.Button" preserve="all" />
+    <type fullname="UnityEngine.UI.CanvasScaler" preserve="all" />
+    <type fullname="UnityEngine.UI.ContentSizeFitter" preserve="all" />
+    <type fullname="UnityEngine.UI.GraphicRaycaster" preserve="all" />
+    <type fullname="UnityEngine.UI.GridLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.HorizontalLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.Image" preserve="all" />
+    <type fullname="UnityEngine.UI.LayoutElement" preserve="all" />
+    <type fullname="UnityEngine.UI.Mask" preserve="all" />
+    <type fullname="UnityEngine.UI.Outline" preserve="all" />
+    <type fullname="UnityEngine.UI.RawImage" preserve="all" />
+    <type fullname="UnityEngine.UI.Scrollbar" preserve="all" />
+    <type fullname="UnityEngine.UI.ScrollRect" preserve="all" />
+    <type fullname="UnityEngine.UI.Shadow" preserve="all" />
+    <type fullname="UnityEngine.UI.Slider" preserve="all" />
+    <type fullname="UnityEngine.UI.Text" preserve="all" />
+    <type fullname="UnityEngine.UI.VerticalLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.FontData" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.MaskableGraphic/CullStateChangedEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.AnimationTriggers" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Button/ButtonClickedEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.ColorBlock" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Navigation" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.ScrollRect/ScrollRectEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Scrollbar/ScrollEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.SpriteState" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Slider/SliderEvent" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.UIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Canvas" preserve="all" />
+    <type fullname="UnityEngine.CanvasGroup" preserve="all" />
+    <type fullname="UnityEngine.CanvasRenderer" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityShared, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="DevonLocalization.LocalizedSprite" preserve="all" />
+    <type fullname="DevonLocalization.LocalizedText" preserve="all" />
+    <type fullname="DevonLocalization.LocalizedTextMeshProUGUI" preserve="all" />
+    <type fullname="Disney.Kelowna.Common.GameObjectTree.DynamicTreeNodeDefinition" preserve="all" />
+    <type fullname="Disney.Kelowna.Common.GameObjectTree.StaticTreeNodeDefinition" preserve="all" />
+    <type fullname="Disney.Kelowna.Common.GameObjectTree.TreeController" preserve="all" />
+    <type fullname="Disney.Kelowna.Common.ImageCleaner" preserve="all" />
+    <type fullname="Disney.Kelowna.Common.SafeAreaRectTransformAnchors" preserve="all" />
+    <type fullname="Disney.Kelowna.Common.SEDFSM.StateMachineContext" preserve="all" />
+    <type fullname="Disney.Kelowna.Common.SEDFSM.StateMachineDefinition" preserve="all" />
+    <type fullname="Disney.Kelowna.Common.SEDFSM.StateMachineLoader" preserve="all" />
+    <type fullname="Disney.Native.AccessibilitySettings" preserve="all" />
+    <type fullname="Disney.Native.ScrollerAccessibilitySettings" preserve="all" />
+    <type fullname="Disney.Kelowna.Common.MaterialContentKey" preserve="nothing" serialized="true" />
+    <type fullname="Disney.Kelowna.Common.PrefabContentKey" preserve="nothing" serialized="true" />
+    <type fullname="Disney.Kelowna.Common.SpriteContentKey" preserve="nothing" serialized="true" />
+    <type fullname="Disney.Kelowna.Common.GameObjectTree.TreeNodeDefinitionContentKey" preserve="nothing" serialized="true" />
+    <type fullname="Disney.Kelowna.Common.SEDFSM.ExternalEvent" preserve="nothing" serialized="true" />
+    <type fullname="Disney.Kelowna.Common.SEDFSM.State" preserve="nothing" serialized="true" />
+    <type fullname="Disney.Kelowna.Common.SEDFSM.StateMachineLoader/Binding" preserve="nothing" serialized="true" />
+    <type fullname="Disney.Kelowna.Common.SEDFSM.Transition" preserve="nothing" serialized="true" />
+    <type fullname="Disney.Kelowna.Common.FontContentKey" preserve="nothing" serialized="true" />
+    <type fullname="Disney.Kelowna.Common.Texture2DContentKey" preserve="nothing" serialized="true" />
+    <type fullname="Disney.Kelowna.Common.TimeSpanUnityWrapper" preserve="nothing" serialized="true" />
+    <type fullname="Disney.Kelowna.Common.DateUnityWrapper" preserve="nothing" serialized="true" />
+    <type fullname="Disney.Kelowna.Common.LocalizedSpriteAssetContentKey" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Tutorial">
+    <type fullname="ClubPenguin.Tutorial.TutorialDefinitionKey" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.TextCoreFontEngineModule">
+    <type fullname="UnityEngine.TextCore.FaceInfo" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.Glyph" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.GlyphMetrics" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.GlyphRect" preserve="nothing" serialized="true" />
+  </assembly>
+</linker>

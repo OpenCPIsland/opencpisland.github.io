@@ -88,23 +88,23 @@
     }
 
     var buildUrl = "games/webgl/Build";
-    var gameVersion = "4.2.0"; 
-    var loaderUrl = `${buildUrl}/StableRelease42.loader.js?v=${gameVersion}`;
+    var gameVersion = "10.0.0"; 
+    var loaderUrl = `${buildUrl}/Archived.loader.js?v=${gameVersion}`;
         
-    const dataParts = Array.from({ length: 36 }, (_, i) => {
+    const dataParts = Array.from({ length: 38 }, (_, i) => {
         const id = (i + 1).toString().padStart(2, '0');
-        return `${buildUrl}/StableRelease42.data.unityweb.part${id}?v=${gameVersion}`;
+        return `${buildUrl}/Archived.data.unityweb.part${id}?v=${gameVersion}`;
     });
 
     var config = {
         arguments: [],
         dataUrl: "", 
-        frameworkUrl: `${buildUrl}/StableRelease42.framework.js?v=${gameVersion}`,
-        codeUrl: `${buildUrl}/StableRelease42.wasm?v=${gameVersion}`,
+        frameworkUrl: `${buildUrl}/Archived.framework.js?v=${gameVersion}`,
+        codeUrl: `${buildUrl}/Archived.wasm?v=${gameVersion}`,
         streamingAssetsUrl: "games/webgl/StreamingAssets",
-        companyName: "OpenCPI",
+        companyName: "OpenCPI Interactive",
         productName: "CP Island",
-        productVersion: "1.13.5",
+        productVersion: "1.20.1",
         showBanner: unityShowBanner,
         matchWebGLToCanvasSize: true,
     };
